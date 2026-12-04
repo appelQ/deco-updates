@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "channels": {
+    "alpha": {
+      "version": "0.30.6",
+      "versionName": "0.30.6-alpha.1",
+      "channel": "alpha",
+      "publishedAt": "2026-12-04T15:18:38.819Z",
+      "downloadUrl": "https://asurgent.sharepoint.com/sites/Documentation/Delade%20dokument/Forms/AllItems.aspx?id=%2Fsites%2FDocumentation%2FDelade+dokument%2FIT%2FDECO%2FInstallationsfiler%2FAlpha%2FDECO-0.30.6-alpha.1%2FDECO-0.30.6-alpha.1.zip",
+      "sha256": "6e72b3d6365535fb1b652edf2778e5e174803ce69d152b0b12153a5e181c54a6",
+      "notes": "Tidigare alpha för distributionsprov. De efterföljande inloggningsrättningarna ingår inte. Ingen Beta eller Stable är publicerad."
+    },
+    "beta": null,
+    "stable": null
+  }
+}
