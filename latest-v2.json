@@ -1,7 +1,16 @@
 {
   "schemaVersion": 2,
   "channels": {
-    "alpha": null,
+    "alpha": {
+      "version": "0.30.15",
+      "versionName": "0.30.15-alpha.1",
+      "channel": "alpha",
+      "publishedAt": "2026-12-17T05:00:55.170Z",
+      "downloadUrl": "https://asurgent.sharepoint.com/sites/Documentation/Delade%20dokument/Forms/AllItems.aspx?id=%2Fsites%2FDocumentation%2FDelade+dokument%2FIT%2FDECO%2FInstallationsfiler%2FAlpha%2FDECO-0.30.15-alpha.1%2FDECO-0.30.15-alpha.1.zip",
+      "sha256": "407558c07618f1f10213534f498cb0adc9891d6ada822bcc81e5bd8f50d84b11",
+      "packageType": "zip",
+      "notes": "Samlad Alpha med batch 1–2. ZIP för befintlig standardinstallation. Senare opaketerade diagnostik- och Docs-rättningar ingår inte. Ingen Beta eller Stable."
+    },
     "beta": null,
     "stable": null
   }
